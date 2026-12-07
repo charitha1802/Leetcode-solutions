@@ -53,6 +53,7 @@
 | [0008-string-to-integer-atoi](https://github.com/charitha1802/Leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [0067-add-binary](https://github.com/charitha1802/Leetcode-solutions/tree/master/0067-add-binary) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/charitha1802/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charitha1802/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/charitha1802/Leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/charitha1802/Leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Stack
@@ -87,6 +88,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charitha1802/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/charitha1802/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/charitha1802/Leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sliding Window
@@ -128,4 +130,8 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/charitha1802/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charitha1802/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
