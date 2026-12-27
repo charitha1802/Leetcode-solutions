@@ -31,6 +31,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/charitha1802/Leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charitha1802/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/charitha1802/Leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/charitha1802/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/charitha1802/Leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Two Pointers
 |  |
@@ -54,6 +55,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/charitha1802/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charitha1802/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charitha1802/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/charitha1802/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -91,12 +93,14 @@
 | ------- |
 | [0067-add-binary](https://github.com/charitha1802/Leetcode-solutions/tree/master/0067-add-binary) |
 | [3360-stone-removal-game](https://github.com/charitha1802/Leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/charitha1802/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [2747-count-zero-request-servers](https://github.com/charitha1802/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/charitha1802/Leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charitha1802/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/charitha1802/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
