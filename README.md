@@ -43,6 +43,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/charitha1802/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/charitha1802/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/charitha1802/Leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
@@ -160,4 +161,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/charitha1802/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/charitha1802/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
