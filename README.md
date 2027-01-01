@@ -165,4 +165,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/charitha1802/Leetcode-solutions/tree/master/0278-first-bad-version) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/charitha1802/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
